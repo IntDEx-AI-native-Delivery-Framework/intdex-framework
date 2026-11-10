@@ -1,89 +1,71 @@
 # IntDEx Adopters and Practitioners Experience
 
-This folder is dedicated to experiences from individuals and organisations that are evaluating, piloting, adopting, or applying IntDEx in practice.
+This folder records approved and, where necessary, anonymised summaries
+of experiences from individuals and organisations evaluating, piloting,
+adopting, or applying IntDEx in practice.
 
-The purpose is to collect practical experience and evidence that can support the continued evaluation, validation, and improvement of IntDEx as a
-research initiative and AI-native delivery framework.
+Adopters and practitioners should not add implementation experiences or
+supporting evidence directly to this folder for their and community data privacy.
 
-Both positive and negative experiences are valuable. Contributors are encouraged to report limitations, difficulties, unsuccessful approaches,
-and areas where IntDEx could be improved.
+## Private Submission Process
 
-## What to Submit
+Implementation experiences and supporting evidence should be submitted
+privately to the designated IntDEx administrator via [support@intdex.org](mailto:support@intdex.org).
 
-Each experience should provide sufficient context to understand how IntDEx was evaluated or applied.
+The submission should describe:
 
-Where applicable, please include:
+- The adoption or evaluation context
+- The IntDEx version used, where applicable
+- The IntDEx elements or artefacts or practices applied/implemented
+- How IntDEx was evaluated or implemented
+- What worked well
+- What did not work as expected
+- Challenges and limitations identified
+- Adaptations that were required
+- Observed outcomes
+- Recommendations for improving IntDEx
+- Evidence supporting the reported adoption
 
-- **Contributor or organisation**
-- **Context of adoption or evaluation**
-- **IntDEx version**, if applicable
-- **IntDEx elements or artefacts used**
-- **Purpose of the adoption or evaluation**
-- **How IntDEx was applied, what was adopted/implemented**
-- **What worked well**
-- **What did not work as expected**
-- **Challenges or limitations identified**
-- **Adaptations that were required**
-- **Observed outcomes or benefits**
-- **Recommendations for improvement**
+## Evidence of Adoption and Acknowledgment
 
-## Evidence of Adoption
+Submitters should provide appropriate evidence demonstrating that IntDEx
+was evaluated, piloted, adopted, or applied in practice especially if they wish to be acknowledged.
 
-Where possible, submissions should include or reference evidence demonstrating the practical evaluation or adoption of IntDEx.
+Where necessary, submitters should be able to demonstrate or clarify the
+evidence to the designated IntDEx administrator.
 
-Evidence may include, where appropriate:
+Evidence may include some implementation artefacts, project records,
+anonymised examples, reports, screenshots, measurements, observations,
+repository references, or other verifiable material. However, it doesn’t need to cover every single aspect of the implementation
 
-- Project or repository artefacts
-- IntDEx artefacts produced during the implementation
-- Anonymised examples or extracts
-- Evaluation results
-- Measurements or observations
-- Implementation records
-- Screenshots
-- Reports
-- Relevant project documentation
-- Other verifiable evidence of practical use
+A statement of adoption without sufficient supporting evidence may be
+recorded as community feedback but should not be treated as verified
+evidence of adoption.
 
-Evidence should be sufficient to support the implementation and, where necessary, allow the adoption or evaluation to be demonstrated
-or independently verified.
+## Confidentiality
 
-A statement of adoption without some short of supporting evidence may still be useful as community feedback but should not automatically be considered verified
-evidence of IntDEx adoption.
+Submitters should only provide information that they are authorised to share.
 
-## Evidence That Cannot Be Shared Publicly
+Information will not be added to this shared folder without the submitter's explicit agreement.
 
-We recognise that some implementation evidence may contain confidential, commercially sensitive, security-sensitive, personal, or proprietary
-information.
+The submitter and IntDEx administrator should agree on whether the
+experience may be:
 
-Do not upload information that you are not authorised to share.
+- recorded privately;
+- represented through an anonymised summary;
+- attributed to the individual;
+- attributed to the organisation; or
+- considered for a future case study or research output.
 
-Where evidence cannot be included in this repository, the contributor may contact the Admin.
+Content submitted by community members in this folder may be deleted without notice to reduce confidentiality risks.
 
-## Experience Record
+## Publication of Summaries
 
-A submission should preferably follow this structure:
+After reviewing the submission, the IntDEx administrator may prepare an
+anonymised or contributor-approved summary for this folder.
 
-**Contributor / Organisation:**  
-**Role:**  
-**IntDEx Version:**  
-**Context:**  
-**Purpose:**  
-**IntDEx Elements Used:**  
-**Implementation / Evaluation Approach:**  
-**Experience:**  
-**What Worked:**  
-**What Did Not Work:**  
-**Challenges / Limitations:**  
-**Observed Outcomes:**  
-**Evidence Provided:**  
-**Additional Evidence Available for Verification:** Yes / No / Subject to approval  
-**Recommendations:**  
-**Public Acknowledgement:** Yes / No / Please contact me first  
+No identifiable information should be published without the submitter's
+agreement.
 
-## Use of Submitted Experiences
-
-Submitted experiences may inform the continued research, evaluation, and development of IntDEx.
-
-Submission of an experience does not constitute certification, conformity, endorsement, or formal validation by IntDEx.
-
-Where appropriate and with agreement, individuals and organisations may be acknowledged as IntDEx adopters or practitioners.
+Publication of a summary does not constitute certification, conformity,
+endorsement, partnership, or formal validation by IntDEx.
