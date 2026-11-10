@@ -89,6 +89,19 @@ Contributions are reviewed by the IntDEx maintainers before being
 incorporated into official IntDEx materials. Submission of a
 contribution does not guarantee its acceptance.
 
+Teh community (all of us) should welcome constructive contributions only
+
+When participating or contributing, please:
+
+- Be respectful and constructive.
+- Keep discussions relevant to IntDEx and AI-native software delivery.
+- Clearly explain proposed changes, ideas, or feedback.
+- Respect the work of other community members and of others.
+- Do not share confidential, sensitive, or proprietary information.
+- Clearly identify relevant affiliations or interests where appropriate.
+
+Contributions and feedback may be reviewed before being incorporated into official IntDEx materials. Submission of a contribution does not guarantee its acceptance or inclusion in the framework.
+
 ## Community Recognition
 
 IntDEx aims to recognise individuals and organisations that contribute to the development, review, evaluation, and adoption of the framework.
