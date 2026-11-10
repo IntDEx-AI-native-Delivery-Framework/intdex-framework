@@ -6,6 +6,8 @@ IntDEx is a framework for AI-native software delivery, designed to support the s
 
 This repository provides a common space for the IntDEx community to discuss the framework, propose improvements, share experiences, report issues, and contribute to its continued development.
 
+[Community Members](IntDEx Community Members.md)
+
 ## Who Can Participate?
 
 The community is open to:
@@ -93,9 +95,11 @@ IntDEx aims to recognise individuals and organisations that contribute to the de
 
 With their agreement, community participants may be acknowledged as:
 
-- Reviewers
-- Contributors
 - Adopters
+- Contributors
+- Reviewers
+
+[Community Members](IntDEx Community Members.md)
 
 ## Community Governance
 
