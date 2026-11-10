@@ -37,4 +37,4 @@ academic, or practitioner feedback.
 
 Community members are listed with their agreement.
 
-[Community Members](COMMUNITY_MEMBERS.md)
+[README](README.md)
