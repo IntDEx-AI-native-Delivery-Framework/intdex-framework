@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use IntDEx, please cite this framework and consider citing the associated research paper."
+
+title: "IntDEx: AI-native Delivery Experience Framework"
+
+authors:
+  - family-names: "Ktenas"
+    given-names: "Spyridon"
+
+version: "1.0.0"
+
+date-released: "2026-11-27"
+
+license: CC-BY-4.0
+
+repository-code: "https://github.com/IntDEx/intdex-framework"
+
+url: "https://intdex.org"
