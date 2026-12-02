@@ -3,7 +3,7 @@
 **Framework version:** 1.0.0  
 **Status:** Public release  
 **Official website:** [IntDEx.org](https://intdex.org)  
-**Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
 **Last updated:** 2026/11/27  
 
 **A framework for developing and managing digital solutions with AI as the primary delivery capability**
@@ -205,7 +205,7 @@ Keep the minimum useful, versioned artefact chain: engine manifest and governanc
 
 ### 5.2 Secure generation and untrusted input
 
-Use deterministic checks alongside behavioural testing: static analysis of generated code, dependency and known-vulnerability scanning, secret scanning over source **and** engine artefacts, insecure-default detection, licence review and a machine-readable dependency inventory where appropriate. Check dependencies when they change and triage unknown or unmaintained packages. Validate authentication, authorisation, privacy and input/output boundaries explicitly; security controls implicit in an original implementation may disappear in a rebuild.
+Use deterministic checks alongside behavioural testing: static analysis of generated code, dependency and known-vulnerability scanning, secret scanning over source **and** engine artefacts, insecure-default detection, License review and a machine-readable dependency inventory where appropriate. Check dependencies when they change and triage unknown or unmaintained packages. Validate authentication, authorisation, privacy and input/output boundaries explicitly; security controls implicit in an original implementation may disappear in a rebuild.
 
 Treat repository content, retrieved documents, web pages and tool output as **data, not instructions**. Prompt-injection defence is an architectural problem: isolate untrusted content, restrict filesystem and command access, limit credentials and outbound destinations, and require review at export and deployment boundaries. Before granting a new capability, evaluate the worst outcome if an attacker controlled the engine with that capability. Record injection as an ongoing risk with an owner; a prompt saying “ignore malicious instructions” is not an adequate boundary.
 
