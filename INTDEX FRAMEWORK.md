@@ -291,6 +291,7 @@ implementation experience may be submitted through the canonical repository.
 
 Repository contributions are recognised through the repository's version
 history and contributor information. Participation in the IntDEx
+
 Collaborators Community is managed separately through
 [IntDEx.org](https://intdex.org).
 
