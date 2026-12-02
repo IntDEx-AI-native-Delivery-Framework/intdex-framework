@@ -3,7 +3,7 @@
 **Framework version:** 1.0.0  
 **Status:** Public release  
 **Official website:** [IntDEx.org](https://intdex.org)  
-**Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
 **Last updated:** 2026/11/27 
 
 **Third-Party References**
@@ -726,7 +726,7 @@ Behaviour validation answers "does it do what was asked".
 
 - Default-credential and insecure-default detection. A seeded credential, or a disabled security control must fail a check. Reporting it in a completion summary is not a control. A human reading a long summary will not reliably act on it.
 
-- Third-party and licence review for anything the engine introduces into the product.
+- Third-party and license review for anything the engine introduces into the product.
 
 -A machine-readable software bill of materials (SBOM) for the delivered product, in a standard format such as CycloneDX or SPDX, produced and checked on every dependency change, with the dependencies introduced by the engine clearly identified.
 
@@ -836,7 +836,7 @@ An artefact and traceability mechanism that versions delivery artefacts, records
 
 A policy and identity mechanism that manages user and system identities, access rights, secrets, approvals, and automated policy enforcement, following the principle of least privilege.
 
-An engineering assurance mechanism that uses automated tests, AI evaluations, security and dependency scans, licence checks, SBOMs, secret detection, infrastructure checks, and other deterministic tools to independently validate the generated solution.
+An engineering assurance mechanism that uses automated tests, AI evaluations, security and dependency scans, license checks, SBOMs, secret detection, infrastructure checks, and other deterministic tools to independently validate the generated solution.
 
 A delivery mechanism that manages automated build, testing and deployment pipelines, protects important branches and environments, controls releases, and supports tested rollback when problems occur.
 
@@ -874,7 +874,7 @@ The use of AI services will introduce new, different types of costs to digital s
 
 Following  digital sovereignty is understood as control over the digital services and tools: the ability to influence, check and correct data, software, standards, processes, services and infrastructures. In an AI delivery framework, this concerns two distinct objects: the AI delivery engine's own artefacts (prompts, constraints, context, documentation, licensing, flows, tools and services), and the specific AI model or provider instance the engine is configured to use for a given delivery.
 
-IntDEx addresses the first by the engine’s versioned artefacts that should be held in a repository under the organisation’s control, in open, portable formats, under a recorded licence.
+IntDEx addresses the first by the engine’s versioned artefacts that should be held in a repository under the organisation’s control, in open, portable formats, under a recorded license.
 
 The second depends on procurement and infrastructure decisions outside this framework's scope, for example which company owns or operates a given model, which IntDEx deliberately does not prescribe.
 
