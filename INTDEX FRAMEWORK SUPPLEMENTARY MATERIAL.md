@@ -5351,7 +5351,6 @@ exit $overall
     skills
 .pdm
     AI-native Delivery Experience - IntDEx_v1.md
-    README.md
     ai_delivery_engine
     ai_delivery_engine_manifest_v1.md
     artefact_traceability_v1.md
