@@ -91,7 +91,7 @@ community feedback.
 
 See CONTRIBUTING.md.
 
-## Licence
+## License
 
 See LICENSE.
 
