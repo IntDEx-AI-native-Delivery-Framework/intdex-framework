@@ -23,7 +23,7 @@ The authoritative framework specification is:
 IntDEx defines:
 
 - seven principles for AI-native delivery;
-- a seven-phase non-linear delivery flow;
+- a seven-phase rapid, readiness-driven flow;
 - human roles and decision rights;
 - mandatory human-in-the-loop checkpoints;
 - independent evidence requirements;
@@ -41,7 +41,7 @@ artefacts, but consequential decisions and correctness claims require
 appropriate controls, independent evidence and accountable human oversight.
 
 The objective is not to maximise documentation. It is to make AI-native
-delivery **rebuildable, inspectable and challengeable**.
+delivery **standardised, rebuildable, inspectable and challengeable**.
 
 ## Delivery flow
 
