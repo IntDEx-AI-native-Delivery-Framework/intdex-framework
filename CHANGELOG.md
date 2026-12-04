@@ -1,6 +1,10 @@
 # Changelog
 
 All notable changes to the IntDEx framework are documented in this file.
+## Changes 
+
+[INTDEX FRAMEWORK.md Commit History](https://github.com/IntDEx-AI-native-Delivery-Framework/intdex-framework/commits/main/INTDEX%20FRAMEWORK.md)
+
 
 ## [1.0.0] - 2026-11-27
 
