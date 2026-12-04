@@ -73,17 +73,17 @@ Note: Implementation guides, playbooks and worked examples are companion materia
 
 The following characteristics define the nature of a framework that assumes rapid artefact creation, technology dependency that needs to be managed, real time context feeds and human augmentation.
 
-## S2.1. Non-Linear
+## S2.1. Rapid, readiness-driven flow
 
-AI-native delivery is considered as been non-linear because different engineering activities can be implemented practically in parallel. The fast delivery of intermediate results dissolves phase boundaries. In traditional development (even in an agile context), work is arranged into sequential stages. AI-native delivery breaks this sequencing as intents, prompts, models, constraints, data, and human oversight   influence one another continuously, and changes in any of these elements can reshape the others immediately.
+AI-native delivery can move quickly and produce results relevant to different delivery phases at the same time. Progress is determined by readiness rather than by completion of a fixed sequence of phases. Engineering activities can take place in parallel, and teams can move directly to the phase that needs attention.
 
-This creates an environment defined by continuous interaction rather than staged progression. The AI delivery engine may change in response to model performance, drift, cost, latency, and safety considerations and this may require the team to immediately revisit other delivery phases. Delivery readiness is determined by behavioural quality rather than by iteration boundaries, reflecting principles of flow-based delivery. Monitoring provides real-time insight into delivery-engine drift, hallucinations, constraint degradation, and data quality, ensuring that engineering decisions remain responsive to the AI delivery engine’s evolving behaviour.
+The rapid production of intermediate results reduces the boundaries between phases. Intents, prompts, models, constraints, data, implementation, validation and human oversight continuously influence one another. A change in one may therefore require immediate work in another phase. For example, a change in model performance, cost, latency, safety or behaviour may require the team to revisit architecture, generation, validation or other relevant activities.
 
-Non-linearity in IntDEx therefore describes the mutual influence of engineering concerns. AI-native systems require continuous, bidirectional adjustment across requirements, prompts, models, architecture, and oversight, making fixed sequences impractical and counterproductive.
+This makes the IntDEx delivery flow non-linear as a consequence of how the work is performed. Requirements, implementation, testing and architecture can develop together rather than being completed as separate stages. Work may move between phases or take place across several phases at the same time, while required controls, evidence and human decisions still apply.
 
-Requirements, implementation, testing, and architecture influence each other simultaneously rather than sequentially.
+Delivery readiness is based on behavioural quality, evidence, controls and required decisions, rather than iteration boundaries. Monitoring continuously provides observations about the delivery engine and the delivered solution, and these observations can trigger further work in any relevant phase.
 
-IntDEx replace linear SDLC progression with a continuous intelligence loop, where any phase can trigger a return to any other phase. Requirements are expressed as intents rather than fixed user stories, and they evolve during development as behaviour emerges. Human pair interaction, collaboration between developers and analysts or testers, supports that requirements, implementation, and testing occur simultaneously.
+IntDEx therefore replaces a fixed sequence of delivery stages with a rapid, readiness-driven flow. Intents can evolve as behaviour and new information emerge, while human collaboration between business, engineering, validation and oversight roles helps keep changes aligned with the intended behaviour and applicable constraints.
 
 The framework is aligning with flow-based delivery principles advocated relevant methodogies and flow research.
 
@@ -229,7 +229,7 @@ Note that until a gate's/checkpoint evidence blocking path has been demonstrated
 
 # S3. Phase-Level Specification of the Delivery Flow
 
-The IntDEx delivery flow describes AI-native delivery phases designed to support teams focusing on an AI-Native approaches. Each phase is revisited as needed at any order, reflecting the non-linear and emergent nature of AI-native development.
+The IntDEx delivery flow describes AI-native delivery phases designed to support teams focusing on an AI-Native approaches. Each phase is revisited as needed at any order, reflecting the rapid, readiness-driven flow and emergent nature of AI-native development.
 
 ## S3.1. Phase 1: Intent Definition
 
@@ -409,7 +409,7 @@ Continuous monitoring tracks AI delivery engine behaviour in production, identif
 
 Process
 
-Monitoring includes drift detection, hallucination monitoring, constraint degradation tracking, data quality alerts, real-world usage analysis, AI safety monitoring. Continuous automated validation should be used. AI-engine instructions with known deliverables can be passed on to the new version of AI-engine, the new results should be compared to previously accepted results. Behaviour Validation can trigger Monitoring Actions. These signals/findings may trigger new delivery cycles, reflecting the non-linear nature of AI-native systems.
+Monitoring includes drift detection, hallucination monitoring, constraint degradation tracking, data quality alerts, real-world usage analysis, AI safety monitoring. Continuous automated validation should be used. AI-engine instructions with known deliverables can be passed on to the new version of AI-engine, the new results should be compared to previously accepted results. Behaviour Validation can trigger Monitoring Actions. These signals/findings may trigger new delivery cycles, reflecting the rapid, readiness-driven flow and the non-linear nature of AI-native systems.
 
 Enterprise monitoring should distinguish delivery-engine telemetry from delivered-solution telemetry. Delivery-engine observability may include transaction lead time, queue/wait time for human checkpoints, first-pass validation rate, rework, model/tool failure rate, context retrieval quality, evidence completeness, cost per accepted change, model/provider distribution and blocked-policy events. Where service-level objectives are used, they should target both throughput and assurance, for example delivery lead time together with maximum unresolved high-severity checkpoint debt. Metric definitions must identify their authoritative data source so model-generated estimates are not confused with measured telemetry.
 
@@ -607,7 +607,7 @@ Traditional Agile methodologies rely on boxed iterations such as sprints. Howeve
 
 Delivery planning is continuous and readiness-triggered rather than time-boxed: work is replenished into the flow as soon as capacity allows and a readiness signal (an approved intent, a cleared dependency, an available slot) is present, not on a fixed monthly date. Short delivery syncs occur every 1-3 weeks, or are triggered immediately by a monitoring/ACBV signal, a breached cost or risk threshold, or a growing backlog of unresolved human checkpoints. The focus is on lead time, blocked checkpoints, and emerging risk rather than calendar status monitoring. Strategic planning continues on a slower cadence, typically quarterly or semi-annually, to align medium-term roadmaps with organisational objectives. However, the strategic cadence sets direction only and must not gate or slow down the continuous delivery flow beneath it.
 
-This flow-based approach aligns with the non-linear nature of AI-native development, where behaviour evolves continuously and cannot be constrained by rigid iteration boundaries. The proposed frequency of events should be tested to be proven. The proposal is based on experience from the only case of practical implementation and input of current agile best practices.
+This flow-based approach aligns with the non-linear nature of AI-native development, where behaviour evolves continuously and cannot be constrained by rigid iteration boundaries. The proposed frequency of events should be tested and validated. It is based on experience from the assessed cases and should be reviewed and adapted by adopting teams.
 
 Pair Interaction, Pair Behaviour Validation
 
@@ -1044,7 +1044,7 @@ More and smaller teams vs less and bigger teams. Team size should be guided main
 
 IntDEx was refined through hands-on experimentation in a software development initiative for research purposes. The research project required rapid development and prototyping, and adaptive refinement of digital tools. The practical application triggered the research on the need for:
 
-Nonlinear, flow-based delivery cycles
+Rapid, readiness-driven non-linear flow-based delivery cycles
 
 Emergence, needs and changes arise from many small interactions
 
@@ -1114,7 +1114,7 @@ Important notice: IntDEx does not guarantee compliance with applicable laws, reg
 
 ## S7.1 IntDEx end-to-end components connection:
 
-IntDEx connects its components through a governed, end-to-end delivery loop. During intent definition, humans establish the required behaviour, constraints and acceptance criteria before implementation; the selected conformance profiles determine the additional controls and evidence obligations applicable to the work. Delivery-engine architecture translates these requirements into a versioned engine manifest, model and context configurations, and governance controls defining what the engine may access, change, execute and release. Within these boundaries, generative creation produces candidate implementations and linked, versioned artefacts, including implementation decisions recorded as Deterministic Data. Behaviour validation then assesses candidates against the accepted criteria, applying evidential-independence rules to distinguish executed observations, human judgements, advisory cross-model reviews and prior baselines from unsupported engine self-reports; Risk-tiered human checkpoints connect the evidence to decision authority: an accountable reviewer records approval, rejection or required revision, and unresolved mandatory checkpoints block progression. Once the applicable controls, evidence requirements and approvals are satisfied, deployment and release phase packages the implementation with its specifications, configuration, validation evidence and tested rollback path. Continuous monitoring identifies operational deviations, which feed into behaviour evolution as revised intents, constraints or engine configurations and trigger renewed validation and review. Thus, profiles specify the obligations, governance controls enforce the boundaries, evidence supports the claims, and checkpoints authorise progression; versioned traceability connects them across a non-linear lifecycle in which findings can return work to any earlier phase.
+IntDEx connects its components through a governed, end-to-end delivery loop. During intent definition, humans establish the required behaviour, constraints and acceptance criteria before implementation; the selected conformance profiles determine the additional controls and evidence obligations applicable to the work. Delivery-engine architecture translates these requirements into a versioned engine manifest, model and context configurations, and governance controls defining what the engine may access, change, execute and release. Within these boundaries, generative creation produces candidate implementations and linked, versioned artefacts, including implementation decisions recorded as Deterministic Data. Behaviour validation then assesses candidates against the accepted criteria, applying evidential-independence rules to distinguish executed observations, human judgements, advisory cross-model reviews and prior baselines from unsupported engine self-reports; Risk-tiered human checkpoints connect the evidence to decision authority: an accountable reviewer records approval, rejection or required revision, and unresolved mandatory checkpoints block progression. Once the applicable controls, evidence requirements and approvals are satisfied, deployment and release phase packages the implementation with its specifications, configuration, validation evidence and tested rollback path. Continuous monitoring identifies operational deviations, which feed into behaviour evolution as revised intents, constraints or engine configurations and trigger renewed validation and review. Thus, profiles specify the obligations, governance controls enforce the boundaries, evidence supports the claims, and checkpoints authorise progression; versioned traceability connects them across a rapid, readiness-drivenm non-linear flow lifecycle in which findings can return work to any earlier phase.
 
 # S8. Data Available
 
