@@ -114,7 +114,7 @@ The producing model's claim that its own work passed is **UNVERIFIED**, not a te
 
 ## 3. Seven-phase delivery flow
 
-These phases are **do not define a mandatory sequenc**. Teams revisit whichever phase a discovery, risk or validation result requires. Each phase has a governed output and a human decision point where required.
+These phases are **do not define a mandatory sequence**. Teams revisit whichever phase a discovery, risk or validation result requires. Each phase has a governed output and a human decision point where required.
 
 ### Phase 1 — Intent definition
 
