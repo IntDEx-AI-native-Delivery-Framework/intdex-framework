@@ -14,9 +14,9 @@
 
 AI can now generate implementation faster than organisations can specify, review and verify it. This moves the bottleneck from coding to decisions about **what should be built, who may approve it, how its behaviour is validated and what evidence supports a release**. Generated code may be incomplete or insecure; an AI system can write a plausible specification, implementation and test that all share the same misunderstanding. A confident self-assessment does not resolve that problem.
 
-IntDEx addresses these risks across the whole delivery lifecycle. It connects behavioural intent, AI-assisted creation, independent evidence, accountable human decisions, release traceability, monitoring, cost, security and sovereignty. It is an **assurance-oriented delivery framework**, not a technology stack, product, reference architecture or replacement for every existing method. Organisations can continue to use hybrid project management, Kanban, DevSecOps and MLOps/LLMOps tools; IntDEx specifies how their work and controls fit together when AI is the delivery engine.
+IntDEx addresses these risks across the whole delivery lifecycle. It connects behavioural intent, AI-assisted creation, independent evidence, accountable human decisions, release traceability, monitoring, cost, security and sovereignty. It is an **assurance-oriented delivery framework**, not a technology stack, product, reference architecture or replacement for every existing method. Organisations can continue to use hybrid project management, Kanban, DevSecOps and MLOps/LLMOps tools; IntDEx specifies how their work and controls fit together when AI powers the delivery engine.
 
-The framework's practical value is to make the delivery process **rebuildable, inspectable and challengeable**. Versioned artefacts explain what the engine was asked to do, what it actually produced, which constraints applied and which independent observations justify accepting it. Recorded human checkpoints make decision rights auditable rather than ceremonial. These mechanisms do not guarantee correctness, safety or legal compliance; they make failures and unsupported claims easier to identify and address.
+The framework's practical value is to make the delivery process **standardised, rebuildable, inspectable and challengeable**. Versioned artefacts explain what the engine was asked to do, what it actually produced, which constraints applied and which independent observations justify accepting it. Recorded human checkpoints make decision rights auditable rather than ceremonial. These mechanisms do not guarantee correctness, safety or legal compliance; they make failures and unsupported claims easier to identify and address.
 
 ### 1.1 Terms used in this document
 
@@ -74,13 +74,13 @@ without corresponding evidence that it is operating as claimed.
 
 ### 2.1 Seven defining characteristics
 
-1. **Non-linear.** Intent, architecture, prompts, validation and monitoring inform one another continuously. A phase can send work back to any other phase; delivery is driven by readiness, not a mandatory sequence of time boxes.
-2. **Emergent.** New needs, limitations and risks become visible through interaction with a non-deterministic engine. Record discoveries and update the applicable intent, controls and validation rather than assuming a first specification is complete.
-3. **Behaviour-driven.** Observable behaviour is the primary acceptance reference. Source code, dependencies, schemas, infrastructure and binaries still need deterministic inspection for security, operations, forensics and supply-chain assurance.
-4. **Intent-centric.** Human-confirmed behavioural intent is the reference for prompts, implementation and validation. Confirm acceptance criteria before implementation, so the engine cannot define success after seeing its own output.
-5. **Context- and constraint-dependent.** The same request may behave differently under different data, rules, jurisdictions and runtime context. Maintain project context and binding constraints separately and test the combinations that matter.
-6. **Model-adaptive.** Models, providers and versions differ and change over time. Assess fitness, cost, latency, sovereignty and behaviour; version routing decisions and retest after changes.
-7. **Human-accountable and evidentially independent.** Humans own consequential decisions. Evidence supporting a correctness claim must come from outside the model that produced the work being assessed.
+1. **Rapid, readiness-driven flow.** Delivery moves through short feedback loops where activities are entered, revisited, and run concurrently based on readiness—not a fixed sequence. Intent, architecture, prompts, validation and monitoring inform one another continuously in a non-linear way. A phase can send work to any other phase.
+3. **Emergent.** New needs, limitations and risks become visible through interaction with a non-deterministic engine. Record discoveries and update the applicable intent, controls and validation rather than assuming a first specification is complete.
+4. **Behaviour-driven.** Observable behaviour is the primary acceptance reference. Source code, dependencies, schemas, infrastructure and binaries still need deterministic inspection for security, operations, forensics and supply-chain assurance.
+5. **Intent-centric.** Human-confirmed behavioural intent is the reference for prompts, implementation and validation. Confirm acceptance criteria before implementation, so the engine cannot define success after seeing its own output.
+6. **Context- and constraint-dependent.** The same request may behave differently under different data, rules, jurisdictions and runtime context. Maintain project context and binding constraints separately and test the combinations that matter.
+7. **Model-adaptive.** Models, providers and versions differ and change over time. Assess fitness, cost, latency, sovereignty and behaviour; version routing decisions and retest after changes.
+8. **Human-accountable and evidentially independent.** Humans own consequential decisions. Evidence supporting a correctness claim must come from outside the model that produced the work being assessed.
 
 These are not all new ideas individually. IntDEx combines them as operating requirements for AI-driven delivery, where generation changes both the speed of work and the way errors can spread.
 
@@ -114,7 +114,7 @@ The producing model's claim that its own work passed is **UNVERIFIED**, not a te
 
 ## 3. Seven-phase delivery flow
 
-These phases are **not a waterfall**. Teams revisit whichever phase a discovery, risk or validation result requires. Each phase has a governed output and a human decision point where the change warrants one.
+These phases are **do not define a mandatory sequenc**. Teams revisit whichever phase a discovery, risk or validation result requires. Each phase has a governed output and a human decision point where required.
 
 ### Phase 1 — Intent definition
 
