@@ -732,6 +732,8 @@ Behaviour validation answers "does it do what was asked".
 
 - Recurring security testing of the delivered solution itself, at a frequency proportional to risk, repeated after release and not only at the point of release (where the team has the mandate from the solution owner to do so)
 
+- For products with digital elements, check whether product security reporting duties apply and when they take effect. Where they apply, identify who assesses findings for reporting, who submits a required report and by what deadline.
+
 Most of these checks are deterministic and run without a model in the decision path, which makes their output acceptable executed evidence. Manual security testing counts as human evidence. Where a check cannot be automated, the gap is recorded. For regulated projects/domains such as public health, finance,  government etc.  this inspection might not be optional.
 
 Generated code and dependencies/ supply-chain assurance
