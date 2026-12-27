@@ -6,6 +6,10 @@ All notable changes to the IntDEx framework are documented in this file.
 [INTDEX FRAMEWORK.md Commit History](https://github.com/IntDEx-AI-native-Delivery-Framework/intdex-framework/commits/main/INTDEX%20FRAMEWORK.md)
 
 
+## [Unreleased]
+
+- Clarified in Supplementary Material S5.2 how to record and interpret an independently checked formal proof. Conformance requirements are unchanged.
+
 ## [1.0.0] - 2026-11-27
 
 ### Initial public release
