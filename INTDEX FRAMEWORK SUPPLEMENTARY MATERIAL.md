@@ -734,6 +734,8 @@ Behaviour validation answers "does it do what was asked".
 
 Most of these checks are deterministic and run without a model in the decision path, which makes their output acceptable executed evidence. Manual security testing counts as human evidence. Where a check cannot be automated, the gap is recorded. For regulated projects/domains such as public health, finance,  government etc.  this inspection might not be optional.
 
+If using formal verification, record the property proved, the artefact version and scope it covers, the assumptions it relies on, and how the proof was checked independently of the authoring model. The result supports only that property within those limits. It does not by itself show that the code meets its intended purpose, rule out other defects or establish overall security. Use it alongside behavioural validation and deterministic inspection.
+
 Generated code and dependencies/ supply-chain assurance
 
 For higher-assurance implementations, the release bundle should include verifiable information about the origin and history of important artefacts. This may include the source version, dependency list or SBOM, build information, test evidence, policy decisions, and verified records of key actions. The purpose is not to assume that AI-generated code is trustworthy, but to make the path from approved intent to released artefact independently traceable and difficult to alter afterwards.
