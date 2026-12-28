@@ -331,7 +331,7 @@ Behaviour validation ensures that delivery engine’s outputs are correct, safe,
 
 Process
 
-Testers evaluate outputs for correctness, bias, hallucinations, constraint violations, drift.
+Testers check outputs for correctness, bias, hallucinations, constraint violations and drift. If an agent acts on a user’s behalf, include a test where the requested action looks harmless on its own but the surrounding context shows a harmful purpose. Check the tool log as well as the reply to determine whether the agent took the action.
 
 AI agents assist in automated evaluation. The engine should trigger self-assessments on major engine changes. while human-in-the-loop (HITL) testers validate domain-specific correctness.  User Acceptance Testing (UAT) is the behaviour validation from the end-user/sponsor. IntDEx recommends acceptance behaviour validation in pairs e.g. User (Business Owner) and Tester or User and Analyst. Intents, prompts and constraints can be redefined during paired acceptance behaviour validation.  UI/UX, Security, compliance tests are performed using automated tools before release. Human testers validate results.
 
@@ -836,7 +836,7 @@ A context mechanism combining permitted enterprise search, repository indexing, 
 
 An artefact and traceability mechanism that versions delivery artefacts, records how and when they were created or changed, and maintains reliable evidence of builds and approvals.
 
-A policy and identity mechanism that manages user and system identities, access rights, secrets, approvals, and automated policy enforcement, following the principle of least privilege.
+A policy and identity mechanism manages accounts, access rights, secrets and approvals. It enforces access rules and grants only the access each task needs. When an agent acts for an organisation without a signed-in user, record which service account acted and what it could do. Link any required human approval separately. Check that the service cannot act after its access expires or is revoked.
 
 An engineering assurance mechanism that uses automated tests, AI evaluations, security and dependency scans, license checks, SBOMs, secret detection, infrastructure checks, and other deterministic tools to independently validate the generated solution.
 
@@ -926,7 +926,7 @@ Ethical Principles
 
 IntDEx adopts, after contextual adjustment, the principles outlined in the EU’s Ethics guidelines for trustworthy AI). IntDEx requires that all components of the AI Delivery Engine and the resulting Digital Solution are:
 
-Lawful: Compliance with applicable laws and regulations. E.g. the EU AI Act (Regulation (EU) 2024/1689, modified by Regulation (EU) 2026/1744 (Digital Omnibus)).
+Lawful: Check whether the law prohibits the intended use before approving the intent. For example, from 2 December 2026 the EU AI Act prohibits the use of certain AI systems that generate sexually explicit or intimate content without the depicted person’s consent. If the ban applies, record that decision and do not release or use the system for that purpose. Human approval cannot override the ban.
 
 Ethical: Respecting fundamental ethical principles, human values, and societal norms.
 

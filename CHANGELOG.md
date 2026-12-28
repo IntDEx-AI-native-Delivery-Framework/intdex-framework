@@ -6,6 +6,25 @@ All notable changes to the IntDEx framework are documented in this file.
 [INTDEX FRAMEWORK.md Commit History](https://github.com/IntDEx-AI-native-Delivery-Framework/intdex-framework/commits/main/INTDEX%20FRAMEWORK.md)
 
 
+## [Unreleased] - 2026-12-28 (IntDEx AI radar report #16)
+
+### Proposed from IntDEx AI radar report #16 — IntDEx Evidence and Evolution Weekly Monitoring (Visitor Triggered) — 2026-12-09
+
+- **INTDEX FRAMEWORK SUPPLEMENTARY MATERIAL.md** — An EU AI Act ban on certain systems that generate non-consensual intimate content began applying on 2 December 2026. A prohibited use calls for a different decision from a use that can proceed with safeguards.
+  - Why: Section S5.8 names the Act but gives no example of when to stop. The edit shows how to record a refusal at intent review rather than treating a ban as a risk a reviewer can accept.
+  - Findings: F-001
+  - Radar evidence: "The Commission states that the AI Act’s ninth prohibited practice, covering harmful AI-based generation of non-consensual sexually explicit or intimate content, became applicable on 2 December 2026.[1]"
+  - Radar evidence: "Intent definition, constraint design, negative testing, human checkpoints, release controls and runtime monitoring may need to distinguish prohibited behaviour from merely undesirable behaviour."
+- **INTDEX FRAMEWORK SUPPLEMENTARY MATERIAL.md** — Services and agents can now use short-lived credentials to act for an organisation without a signed-in user. Knowing which service acted is not the same as knowing who approved the action.
+  - Why: Section S5.4 mentions system identities but does not explain how to trace an action taken without a user account. The edit separates the acting service from the human approver and gives teams a way to check when access ends.
+  - Findings: G-01
+  - Radar evidence: "Services and agents using the Copilot SDK can use short-lived GitHub App installation tokens to make requests for an organisation without relying on a signed-in user’s credentials.[3]"
+  - Radar evidence: "Short-lived installation tokens may reduce reliance on personal credentials, but implementation review is needed to determine permissions, attribution, revocation, scope and whether consequential actions remain subject to independent controls."
+- **INTDEX FRAMEWORK SUPPLEMENTARY MATERIAL.md** — Safety evaluations for delegated tasks now test whether an agent recognises harmful intent when acting on a user’s behalf. An output check alone does not establish what action the agent took.
+  - Why: Section S3.4 tells testers what to look for in outputs. The example extends that check to a delegated action: the tester can compare the agent’s reply with an independent record of what ran.
+  - Findings: F-01
+  - Radar evidence: "The assessment covered delegated tasks and scenarios in which a model acts on a user’s behalf, including recognition of harmful intent in agentic settings.[1]"
+
 ## [Unreleased] - 2026-12-28 (IntDEx AI radar report #15)
 
 ### Proposed from IntDEx AI radar report #15 — IntDEx Evidence and Evolution Weekly Monitoring
